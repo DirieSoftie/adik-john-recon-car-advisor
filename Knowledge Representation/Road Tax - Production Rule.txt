@@ -1,0 +1,81 @@
+ROAD TAX PRODUCTION RULES
+
+// --- MAIN ROAD TAX RULES (INFORMATION GATHERING) ---
+Rule 1: IF [SelectedCarFrame is known] THEN use [EngineCC] and [RoadTaxCategory] from the selected car frame.
+Rule 2: IF [SelectedCarFrame is unknown] AND [EngineCC is unknown] THEN ask the user to provide Engine CC.
+Rule 3: IF [SelectedCarFrame is unknown] AND [RoadTaxCategory is unknown] THEN ask the user whether the vehicle is Saloon or Non-Saloon.
+Rule 4: IF [Region is unknown] THEN ask the user for registration region.
+Rule 5: IF [Region=Semenanjung Malaysia] AND [RoadTaxCategory=Saloon] AND [BuyerType is unknown] THEN ask whether the car will be registered under Individual or Company.
+Rule 6: IF ([Region=Langkawi] OR [Region=Pangkor]) AND [RoadTaxCategory=Saloon] AND [BuyerType is unknown] THEN ask whether the car will be registered under Individual or Company.
+
+// --- SEMENANJUNG MALAYSIA - SALOON - INDIVIDUAL ---
+Rule 7: IF [Region=Semenanjung Malaysia] AND [RoadTaxCategory=Saloon] AND [BuyerType=Individual] AND [EngineCC <= 1000] THEN [RoadTax = RM20.00]
+Rule 8: IF [Region=Semenanjung Malaysia] AND [RoadTaxCategory=Saloon] AND [BuyerType=Individual] AND [EngineCC >= 1001] AND [EngineCC <= 1200] THEN [RoadTax = RM55.00]
+Rule 9: IF [Region=Semenanjung Malaysia] AND [RoadTaxCategory=Saloon] AND [BuyerType=Individual] AND [EngineCC >= 1201] AND [EngineCC <= 1400] THEN [RoadTax = RM70.00]
+Rule 10: IF [Region=Semenanjung Malaysia] AND [RoadTaxCategory=Saloon] AND [BuyerType=Individual] AND [EngineCC >= 1401] AND [EngineCC <= 1600] THEN [RoadTax = RM90.00]
+Rule 11: IF [Region=Semenanjung Malaysia] AND [RoadTaxCategory=Saloon] AND [BuyerType=Individual] AND [EngineCC >= 1601] AND [EngineCC <= 1800] THEN [RoadTax = RM200.00 + ((EngineCC - 1600) * RM0.40)]
+Rule 12: IF [Region=Semenanjung Malaysia] AND [RoadTaxCategory=Saloon] AND [BuyerType=Individual] AND [EngineCC >= 1801] AND [EngineCC <= 2000] THEN [RoadTax = RM280.00 + ((EngineCC - 1800) * RM0.50)]
+Rule 13: IF [Region=Semenanjung Malaysia] AND [RoadTaxCategory=Saloon] AND [BuyerType=Individual] AND [EngineCC >= 2001] AND [EngineCC <= 2500] THEN [RoadTax = RM380.00 + ((EngineCC - 2000) * RM1.00)]
+Rule 14: IF [Region=Semenanjung Malaysia] AND [RoadTaxCategory=Saloon] AND [BuyerType=Individual] AND [EngineCC >= 2501] AND [EngineCC <= 3000] THEN [RoadTax = RM880.00 + ((EngineCC - 2500) * RM2.50)]
+Rule 15: IF [Region=Semenanjung Malaysia] AND [RoadTaxCategory=Saloon] AND [BuyerType=Individual] AND [EngineCC > 3000] THEN [RoadTax = RM2130.00 + ((EngineCC - 3000) * RM4.50)]
+
+// --- SEMENANJUNG MALAYSIA - SALOON - COMPANY ---
+Rule 16: IF [Region=Semenanjung Malaysia] AND [RoadTaxCategory=Saloon] AND [BuyerType=Company] AND [EngineCC <= 1000] THEN [RoadTax = RM20.00]
+Rule 17: IF [Region=Semenanjung Malaysia] AND [RoadTaxCategory=Saloon] AND [BuyerType=Company] AND [EngineCC >= 1001] AND [EngineCC <= 1200] THEN [RoadTax = RM110.00]
+Rule 18: IF [Region=Semenanjung Malaysia] AND [RoadTaxCategory=Saloon] AND [BuyerType=Company] AND [EngineCC >= 1201] AND [EngineCC <= 1400] THEN [RoadTax = RM140.00]
+Rule 19: IF [Region=Semenanjung Malaysia] AND [RoadTaxCategory=Saloon] AND [BuyerType=Company] AND [EngineCC >= 1401] AND [EngineCC <= 1600] THEN [RoadTax = RM180.00]
+Rule 20: IF [Region=Semenanjung Malaysia] AND [RoadTaxCategory=Saloon] AND [BuyerType=Company] AND [EngineCC >= 1601] AND [EngineCC <= 1800] THEN [RoadTax = RM400.00 + ((EngineCC - 1600) * RM0.80)]
+Rule 21: IF [Region=Semenanjung Malaysia] AND [RoadTaxCategory=Saloon] AND [BuyerType=Company] AND [EngineCC >= 1801] AND [EngineCC <= 2000] THEN [RoadTax = RM560.00 + ((EngineCC - 1800) * RM1.00)]
+Rule 22: IF [Region=Semenanjung Malaysia] AND [RoadTaxCategory=Saloon] AND [BuyerType=Company] AND [EngineCC >= 2001] AND [EngineCC <= 2500] THEN [RoadTax = RM760.00 + ((EngineCC - 2000) * RM3.00)]
+Rule 23: IF [Region=Semenanjung Malaysia] AND [RoadTaxCategory=Saloon] AND [BuyerType=Company] AND [EngineCC >= 2501] AND [EngineCC <= 3000] THEN [RoadTax = RM2260.00 + ((EngineCC - 2500) * RM7.50)]
+Rule 24: IF [Region=Semenanjung Malaysia] AND [RoadTaxCategory=Saloon] AND [BuyerType=Company] AND [EngineCC > 3000] THEN [RoadTax = RM6010.00 + ((EngineCC - 3000) * RM13.50)]
+
+// --- SEMENANJUNG MALAYSIA - NON-SALOON - INDIVIDUAL OR COMPANY ---
+Rule 25: IF [Region=Semenanjung Malaysia] AND [RoadTaxCategory=Non-Saloon] AND [EngineCC <= 1000] THEN [RoadTax = RM20.00]
+Rule 26: IF [Region=Semenanjung Malaysia] AND [RoadTaxCategory=Non-Saloon] AND [EngineCC >= 1001] AND [EngineCC <= 1200] THEN [RoadTax = RM85.00]
+Rule 27: IF [Region=Semenanjung Malaysia] AND [RoadTaxCategory=Non-Saloon] AND [EngineCC >= 1201] AND [EngineCC <= 1400] THEN [RoadTax = RM100.00]
+Rule 28: IF [Region=Semenanjung Malaysia] AND [RoadTaxCategory=Non-Saloon] AND [EngineCC >= 1401] AND [EngineCC <= 1600] THEN [RoadTax = RM120.00]
+Rule 29: IF [Region=Semenanjung Malaysia] AND [RoadTaxCategory=Non-Saloon] AND [EngineCC >= 1601] AND [EngineCC <= 1800] THEN [RoadTax = RM300.00 + ((EngineCC - 1600) * RM0.30)]
+Rule 30: IF [Region=Semenanjung Malaysia] AND [RoadTaxCategory=Non-Saloon] AND [EngineCC >= 1801] AND [EngineCC <= 2000] THEN [RoadTax = RM360.00 + ((EngineCC - 1800) * RM0.40)]
+Rule 31: IF [Region=Semenanjung Malaysia] AND [RoadTaxCategory=Non-Saloon] AND [EngineCC >= 2001] AND [EngineCC <= 2500] THEN [RoadTax = RM440.00 + ((EngineCC - 2000) * RM0.80)]
+Rule 32: IF [Region=Semenanjung Malaysia] AND [RoadTaxCategory=Non-Saloon] AND [EngineCC >= 2501] AND [EngineCC <= 3000] THEN [RoadTax = RM840.00 + ((EngineCC - 2500) * RM1.60)]
+Rule 33: IF [Region=Semenanjung Malaysia] AND [RoadTaxCategory=Non-Saloon] AND [EngineCC > 3000] THEN [RoadTax = RM1640.00 + ((EngineCC - 3000) * RM1.60)]
+
+// --- SABAH OR SARAWAK - SALOON - INDIVIDUAL OR COMPANY ---
+Rule 34: IF ([Region=Sabah] OR [Region=Sarawak]) AND [RoadTaxCategory=Saloon] AND [EngineCC <= 1000] THEN [RoadTax = RM20.00]
+Rule 35: IF ([Region=Sabah] OR [Region=Sarawak]) AND [RoadTaxCategory=Saloon] AND [EngineCC >= 1001] AND [EngineCC <= 1200] THEN [RoadTax = RM44.00]
+Rule 36: IF ([Region=Sabah] OR [Region=Sarawak]) AND [RoadTaxCategory=Saloon] AND [EngineCC >= 1201] AND [EngineCC <= 1400] THEN [RoadTax = RM56.00]
+Rule 37: IF ([Region=Sabah] OR [Region=Sarawak]) AND [RoadTaxCategory=Saloon] AND [EngineCC >= 1401] AND [EngineCC <= 1600] THEN [RoadTax = RM72.00]
+Rule 38: IF ([Region=Sabah] OR [Region=Sarawak]) AND [RoadTaxCategory=Saloon] AND [EngineCC >= 1601] AND [EngineCC <= 1800] THEN [RoadTax = RM160.00 + ((EngineCC - 1600) * RM0.32)]
+Rule 39: IF ([Region=Sabah] OR [Region=Sarawak]) AND [RoadTaxCategory=Saloon] AND [EngineCC >= 1801] AND [EngineCC <= 2000] THEN [RoadTax = RM224.00 + ((EngineCC - 1800) * RM0.25)]
+Rule 40: IF ([Region=Sabah] OR [Region=Sarawak]) AND [RoadTaxCategory=Saloon] AND [EngineCC >= 2001] AND [EngineCC <= 2500] THEN [RoadTax = RM274.00 + ((EngineCC - 2000) * RM0.50)]
+Rule 41: IF ([Region=Sabah] OR [Region=Sarawak]) AND [RoadTaxCategory=Saloon] AND [EngineCC >= 2501] AND [EngineCC <= 3000] THEN [RoadTax = RM524.00 + ((EngineCC - 2500) * RM1.00)]
+Rule 42: IF ([Region=Sabah] OR [Region=Sarawak]) AND [RoadTaxCategory=Saloon] AND [EngineCC > 3000] THEN [RoadTax = RM1024.00 + ((EngineCC - 3000) * RM1.35)]
+
+// --- SABAH OR SARAWAK - NON-SALOON - INDIVIDUAL OR COMPANY ---
+Rule 43: IF ([Region=Sabah] OR [Region=Sarawak]) AND [RoadTaxCategory=Non-Saloon] AND [EngineCC <= 1000] THEN [RoadTax = RM20.00]
+Rule 44: IF ([Region=Sabah] OR [Region=Sarawak]) AND [RoadTaxCategory=Non-Saloon] AND [EngineCC >= 1001] AND [EngineCC <= 1200] THEN [RoadTax = RM42.50]
+Rule 45: IF ([Region=Sabah] OR [Region=Sarawak]) AND [RoadTaxCategory=Non-Saloon] AND [EngineCC >= 1201] AND [EngineCC <= 1400] THEN [RoadTax = RM50.00]
+Rule 46: IF ([Region=Sabah] OR [Region=Sarawak]) AND [RoadTaxCategory=Non-Saloon] AND [EngineCC >= 1401] AND [EngineCC <= 1600] THEN [RoadTax = RM60.00]
+Rule 47: IF ([Region=Sabah] OR [Region=Sarawak]) AND [RoadTaxCategory=Non-Saloon] AND [EngineCC >= 1601] AND [EngineCC <= 1800] THEN [RoadTax = RM165.00 + ((EngineCC - 1600) * RM0.17)]
+Rule 48: IF ([Region=Sabah] OR [Region=Sarawak]) AND [RoadTaxCategory=Non-Saloon] AND [EngineCC >= 1801] AND [EngineCC <= 2000] THEN [RoadTax = RM199.00 + ((EngineCC - 1800) * RM0.22)]
+Rule 49: IF ([Region=Sabah] OR [Region=Sarawak]) AND [RoadTaxCategory=Non-Saloon] AND [EngineCC >= 2001] AND [EngineCC <= 2500] THEN [RoadTax = RM243.00 + ((EngineCC - 2000) * RM0.44)]
+Rule 50: IF ([Region=Sabah] OR [Region=Sarawak]) AND [RoadTaxCategory=Non-Saloon] AND [EngineCC >= 2501] AND [EngineCC <= 3000] THEN [RoadTax = RM463.00 + ((EngineCC - 2500) * RM0.88)]
+Rule 51: IF ([Region=Sabah] OR [Region=Sarawak]) AND [RoadTaxCategory=Non-Saloon] AND [EngineCC > 3000] THEN [RoadTax = RM903.00 + ((EngineCC - 3000) * RM1.20)]
+
+// --- LABUAN ---
+Rule 52: IF [Region=Labuan] AND [EngineCC <= 1000] THEN [RoadTax = RM20.00]
+Rule 53: IF [Region=Labuan] AND [EngineCC > 1000] AND [RoadTaxCategory=Saloon] THEN [RoadTax = 50% of Sabah/Sarawak Saloon RoadTax]
+Rule 54: IF [Region=Labuan] AND [EngineCC > 1000] AND [RoadTaxCategory=Non-Saloon] THEN [RoadTax = 50% of Sabah/Sarawak Non-Saloon RoadTax]
+
+// --- LANGKAWI OR PANGKOR ---
+Rule 55: IF ([Region=Langkawi] OR [Region=Pangkor]) AND [EngineCC <= 1000] THEN [RoadTax = RM20.00]
+Rule 56: IF ([Region=Langkawi] OR [Region=Pangkor]) AND [EngineCC > 1000] AND [RoadTaxCategory=Saloon] AND [BuyerType=Individual] THEN [RoadTax = 50% of Semenanjung Saloon Individual RoadTax]
+Rule 57: IF ([Region=Langkawi] OR [Region=Pangkor]) AND [EngineCC > 1000] AND [RoadTaxCategory=Saloon] AND [BuyerType=Company] THEN [RoadTax = 50% of Semenanjung Saloon Company RoadTax]
+Rule 58: IF ([Region=Langkawi] OR [Region=Pangkor]) AND [EngineCC > 1000] AND [RoadTaxCategory=Non-Saloon] THEN [RoadTax = 50% of Semenanjung Non-Saloon RoadTax]
+
+// --- ROAD TAX TEST EXAMPLES FROM CURRENT CAR FRAMES ---
+Example-RoadTax-1: IF [SelectedCar=A40-01] AND [Region=Semenanjung Malaysia] THEN [RoadTaxCategory=Non-Saloon] AND [EngineCC=2493] AND [RoadTax = RM440 + ((2493 - 2000) * RM0.80) = RM834.40]
+Example-RoadTax-2: IF [SelectedCar=LC300-01] AND [Region=Semenanjung Malaysia] THEN [RoadTaxCategory=Non-Saloon] AND [EngineCC=3444] AND [RoadTax = RM1640 + ((3444 - 3000) * RM1.60) = RM2350.40]
+Example-RoadTax-3: IF [SelectedCar=GRY-01] AND [Region=Semenanjung Malaysia] AND [BuyerType=Individual] THEN [RoadTaxCategory=Saloon] AND [EngineCC=1618] AND [RoadTax = RM200 + ((1618 - 1600) * RM0.40) = RM207.20]
+Example-RoadTax-4: IF [SelectedCar=GRY-01] AND [Region=Semenanjung Malaysia] AND [BuyerType=Company] THEN [RoadTaxCategory=Saloon] AND [EngineCC=1618] AND [RoadTax = RM400 + ((1618 - 1600) * RM0.80) = RM414.40]

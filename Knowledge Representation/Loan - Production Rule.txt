@@ -1,0 +1,80 @@
+LOAN PRODUCTION RULES
+
+
+MAIN LOAN RULE
+
+Rule-Main:
+IF [UserAskLoan] THEN
+
+    Rule-Gate:
+    IF [UserAskLoan] THEN do NOT show any calculation, numbers, or estimation until [Car Price], [DownPayPercent], [BankName], and [LoanTenure] are ALL known. Do NOT assume or fill in default values for [DownPayPercent], [BankName], or [LoanTenure]. If any of these is unknown, ask the user for the missing value and wait for the answer. [MinDown = 10%] and [MaxTenure = 9 years] are limits only, NOT default values. The LOAN TEST EXAMPLES below are reference checks only and must NOT be shown or auto-filled as the user's answer.
+
+    Rule-1:
+    IF [SelectedCarFrame is known] THEN use [Price] from the selected car frame as [Car Price].
+
+    Rule-2:
+    IF [SelectedCarFrame is unknown] AND [Car Price is unknown] THEN ask the user for the car price (Car Price).
+
+    Rule-3:
+    [MinDown = 10%]
+
+    Rule-4:
+    IF [DownPayPercent is unknown] THEN ask the user for [DownPayPercent].
+
+    Rule-5:
+    IF [BankName is unknown] THEN ask the user for [BankName].
+
+    Rule-6:
+    IF [BankName = Maybank] THEN [InterestRate = 2.33% p.a]
+
+    Rule-7:
+    IF [BankName = CIMB] THEN [InterestRate = 3.00% p.a]
+
+    Rule-8:
+    IF [BankName = Bank Islam] THEN [InterestRate = 2.35% p.a]
+
+    Rule-9:
+    IF [BankName is not Maybank] AND [BankName is not CIMB] AND [BankName is not Bank Islam] THEN tell the user that only Maybank, CIMB, and Bank Islam are supported AND ask the user to choose one of these three banks.
+
+    Rule-10:
+    IF [LoanTenure is unknown] THEN ask the user for [LoanTenure].
+
+    Rule-11:
+    [MaxTenure = 9 years]
+
+    Rule-12:
+    IF [DownPayPercent < MinDown] THEN tell the user that [MinDown] is the minimum AND use [MinDown] as [DownPayPercent].
+
+    Rule-13:
+    IF [LoanTenure > MaxTenure] THEN tell the user that [MaxTenure] is 9 years AND use [MaxTenure] as [LoanTenure].
+
+    Rule-14:
+    IF [Car Price is known] AND [DownPayPercent is known] AND [InterestRate is known] AND [LoanTenure is known] THEN apply LOAN CALCULATION rules.
+
+    Rule-15:
+    IF [BankName not in rules] THEN tell user to refer to that bank's website for more details. 
+
+Rule-LoanCalc:
+IF [Car Price is known] AND [DownPayPercent is known] AND [InterestRate is known] AND [LoanTenure is known] THEN
+[DownPayAmount = Car Price * DownPayPercent]
+[LoanAmount = Car Price - DownPayAmount]
+[TotalInterest = LoanAmount * InterestRate * LoanTenure]
+[TotalPayable = LoanAmount + TotalInterest]
+[MonthlyInstallment = TotalPayable / (LoanTenure * 12)]
+
+Loan Test Example
+
+Example-Loan-1 (ALPHARD 40 - A40-01, Maybank, 10% Down, 9 Years):
+IF [SelectedCar=A40-01] AND [BankName=Maybank] AND [DownPayPercent=10%] AND [LoanTenure=9] THEN [Car Price=RM362,000] AND [InterestRate=2.33% (0.0233)][DownPayAmount = RM362,000 * 0.10 = RM36,200.00][LoanAmount = RM362,000 - RM36,200 = RM325,800.00][TotalInterest = RM325,800 * 0.0233 * 9 = RM68,320.26][TotalPayable = RM325,800 + RM68,320.26 = RM394,120.26][MonthlyInstallment = RM394,120.26 / (9 * 12) = RM394,120.26 / 108 = RM3,649.26]
+
+Example-Loan-2 (GR YARIS - GRY-01, CIMB, 20% Down, 7 Years):
+IF [SelectedCar=GRY-01] AND [BankName=CIMB] AND [DownPayPercent=20%] AND [LoanTenure=7] THEN [Car Price=RM173,800] AND [InterestRate=3.00% (0.03)][DownPayAmount = RM173,800 * 0.20 = RM34,760.00][LoanAmount = RM173,800 - RM34,760 = RM139,040.00][TotalInterest = RM139,040 * 0.03 * 7 = RM29,198.40][TotalPayable = RM139,040 + RM29,198.40 = RM168,238.40][MonthlyInstallment = RM168,238.40 / (7 * 12) = RM168,238.40 / 84 = RM2,002.84]
+
+Example-Loan-3 (LAND CRUISER LC300 - LC300-01, Bank Islam, 15% Down, 5 Years):
+IF [SelectedCar=LC300-01] AND [BankName=Bank Islam] AND [DownPayPercent=15%] AND [LoanTenure=5] THEN [Car Price=RM426,000] AND [InterestRate=2.35% (0.0235)][DownPayAmount = RM426,000 * 0.15 = RM63,900.00][LoanAmount = RM426,000 - RM63,900 = RM362,100.00][TotalInterest = RM362,100 * 0.0235 * 5 = RM42,546.75][TotalPayable = RM362,100 + RM42,546.75 = RM404,646.75][MonthlyInstallment = RM404,646.75 / (5 * 12) = RM404,646.75 / 60 = RM6,744.11]
+
+Example-Loan-4 (ALPHARD 30 - A30-04, Maybank, Down Payment Below Minimum):
+IF [SelectedCar=A30-04] AND [BankName=Maybank] AND [DownPayPercent=5%] AND [LoanTenure=9] THEN [Car Price=RM160,000] AND [InterestRate=2.33% (0.0233)][DownPayPercent 5% is below MinDown 10%, so use MinDown = 10% (0.10)][DownPayAmount = RM160,000 * 0.10 = RM16,000.00][LoanAmount = RM160,000 - RM16,000 = RM144,000.00][TotalInterest = RM144,000 * 0.0233 * 9 = RM30,196.80][TotalPayable = RM144,000 + RM30,196.80 = RM174,196.80][MonthlyInstallment = RM174,196.80 / (9 * 12) = RM174,196.80 / 108 = RM1,612.93]
+
+Example-Loan-5 (GR YARIS - GRY-03, CIMB, Loan Tenure Above Maximum):
+IF [SelectedCar=GRY-03] AND [BankName=CIMB] AND [DownPayPercent=10%] AND [LoanTenure=12] THEN [Car Price=RM245,000] AND [InterestRate=3.00% (0.03)][LoanTenure 12 years is above MaxTenure 9 years, so use MaxTenure = 9 years][DownPayAmount = RM245,000 * 0.10 = RM24,500.00][LoanAmount = RM245,000 - RM24,500 = RM220,500.00][TotalInterest = RM220,500 * 0.03 * 9 = RM59,535.00][TotalPayable = RM220,500 + RM59,535.00 = RM280,035.00][MonthlyInstallment = RM280,035.00 / (9 * 12) = RM280,035.00 / 108 = RM2,592.92]

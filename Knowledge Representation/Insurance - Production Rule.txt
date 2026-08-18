@@ -1,0 +1,124 @@
+INSURANCE PRODUCTION RULES
+
+
+MAIN INSURANCE RULE
+
+Rule-Main:
+IF [UserAskINSURANCE] THEN
+
+    Rule-1:
+    IF [SelectedCarFrame is known] THEN use [Engine CC] and [Price (as Sum Insured)] from the selected car frame.
+
+    Rule-2:
+    IF [Sum Insured is unknown] THEN ask the user for the car market value (Sum Insured).
+
+    Rule-3:
+    IF [Coverage Type is unknown] THEN ask the user whether they want Comprehensive or Third Party Only.
+
+    Rule-4:
+    IF [Coverage Type=Comprehensive] AND [NCD is unknown] THEN ask the user whether they have NCD (No Claim Discount) or no NCD.
+
+    Rule-5:
+    IF [Customer has NCD] THEN [NCD Percentage = 55%]
+
+    Rule-6:
+    IF [Customer has no NCD] THEN [NCD Percentage = 0%]
+
+    Rule-7:
+    IF [Coverage Type=Comprehensive] AND [Engine CC is known] AND [Sum Insured is known] AND [NCD Percentage is known] THEN apply COMPREHENSIVE INSURANCE CALCULATION rules.
+
+    Rule-8:
+    IF [Coverage Type=Third Party Only] AND [Engine CC is known] AND [NCD Percentage is known] THEN apply THIRD PARTY ONLY CALCULATION rules.
+
+
+COMPREHENSIVE INSURANCE - BASE PREMIUM CALCULATION BY ENGINE CC
+
+Note: Base Premium = Fixed rate for first RM1,000 of Sum Insured + (remaining Sum Insured / 1000) * rate per RM1,000.
+
+Rule-BasePremium-1:
+IF [EngineCC <= 1400] THEN [Base Premium = RM269.00 + ((Sum Insured - 1000) / 1000) * RM26.90]
+
+Rule-BasePremium-2:
+IF [EngineCC >= 1401] AND [EngineCC <= 1650] THEN [Base Premium = RM298.00 + ((Sum Insured - 1000) / 1000) * RM29.80]
+
+Rule-BasePremium-3:
+IF [EngineCC >= 1651] AND [EngineCC <= 2200] THEN [Base Premium = RM341.00 + ((Sum Insured - 1000) / 1000) * RM34.10]
+
+Rule-BasePremium-4:
+IF [EngineCC >= 2201] AND [EngineCC <= 3050] THEN [Base Premium = RM398.00 + ((Sum Insured - 1000) / 1000) * RM39.80]
+
+Rule-BasePremium-5:
+IF [EngineCC >= 3051] AND [EngineCC <= 4100] THEN [Base Premium = RM456.00 + ((Sum Insured - 1000) / 1000) * RM45.60]
+
+Rule-BasePremium-6:
+IF [EngineCC >= 4101] AND [EngineCC <= 4250] THEN [Base Premium = RM513.00 + ((Sum Insured - 1000) / 1000) * RM51.30]
+
+Rule-BasePremium-7:
+IF [EngineCC > 4250] THEN [Base Premium = RM570.00 + ((Sum Insured - 1000) / 1000) * RM57.00]
+
+
+COMPREHENSIVE INSURANCE - TOTAL PREMIUM CALCULATION
+
+Rule-ComprehensiveTotal:
+IF [Base Premium is calculated] AND [NCD Percentage is known] THEN [NCD Discount = Base Premium * NCD Percentage] [Premium After NCD = Base Premium - NCD Discount][Service Tax (8%) = Premium After NCD * 0.08] [Stamp Duty = RM10.00][Total Payable = Premium After NCD + Service Tax + Stamp Duty]
+
+
+THIRD PARTY ONLY
+
+Rule-TPO-BasePremium-1:
+IF [Coverage Type=Third Party Only] AND [EngineCC <= 1400] THEN [Base Premium = RM67.50]
+
+Rule-TPO-BasePremium-2:
+IF [Coverage Type=Third Party Only] AND [EngineCC >= 1401] AND [EngineCC <= 1650] THEN [Base Premium = RM89.60]
+
+Rule-TPO-BasePremium-3:
+IF [Coverage Type=Third Party Only] AND [EngineCC >= 1651] AND [EngineCC <= 2200] THEN [Base Premium = RM134.50]
+
+Rule-TPO-BasePremium-4:
+IF [Coverage Type=Third Party Only] AND [EngineCC >= 2201] AND [EngineCC <= 3050] THEN [Base Premium = RM179.30]
+
+Rule-TPO-BasePremium-5:
+IF [Coverage Type=Third Party Only] AND [EngineCC >= 3051] AND [EngineCC <= 4100] THEN [Base Premium = RM224.20]
+
+Rule-TPO-BasePremium-6:
+IF [Coverage Type=Third Party Only] AND [EngineCC >= 4101] AND [EngineCC <= 4250] THEN [Base Premium = RM269.00]
+
+Rule-TPO-BasePremium-7:
+IF [Coverage Type=Third Party Only] AND [EngineCC > 4250] THEN [Base Premium = RM313.90]
+
+Rule-TPO-Total:
+IF [Coverage Type=Third Party Only] AND [Base Premium is calculated] AND [NCD Percentage is known] THEN [NCD Discount = Base Premium * NCD Percentage][Premium After NCD = Base Premium - NCD Discount][Service Tax (8%) = Premium After NCD * 0.08] [Stamp Duty = RM10.00][Total Payable = Premium After NCD + Service Tax + Stamp Duty]
+
+
+INSURANCETEST EXAMPLES FROM CURRENT CAR FRAMES
+
+
+Example-Insurance-1 (ALPHARD 40 - A40-01, No NCD):
+IF [SelectedCar=A40-01] AND [Customer has no NCD] THEN [EngineCC=2493] AND [Sum Insured=RM342,000] AND [NCD Percentage=0%][Engine CC Band: 2201-3050, Rate=RM39.80 per RM1,000][Base Premium = RM398.00 + ((342,000 - 1,000) / 1000) * RM39.80 = RM398.00 + (341 * RM39.80) = RM398.00 + RM13,571.80 = RM13,969.80][NCD Discount = RM13,969.80 * 0% = RM0.00][Premium After NCD = RM13,969.80][Service Tax (8%) = RM13,969.80 * 0.08 = RM1,117.58][Stamp Duty = RM10.00][Total Payable = RM13,969.80 + RM1,117.58 + RM10.00 = RM15,097.38]
+
+Example-Insurance-2 (ALPHARD 40 - A40-01, Got NCD):
+IF [SelectedCar=A40-01] AND [Customer has NCD] THEN [EngineCC=2493] AND [Sum Insured=RM342,000] AND [NCD Percentage=55%][Base Premium = RM13,969.80][NCD Discount = RM13,969.80 * 55% = RM7,683.39][Premium After NCD = RM13,969.80 - RM7,683.39 = RM6,286.41][Service Tax (8%) = RM6,286.41 * 0.08 = RM502.91][Stamp Duty = RM10.00][Total Payable = RM6,286.41 + RM502.91 + RM10.00 = RM6,799.32]
+
+Example-Insurance-3 (ALPHARD 30 - A30-05, Got NCD):
+IF [SelectedCar=A30-05] AND [Customer has NCD] THEN [EngineCC=3456] AND [Sum Insured=RM199,888] AND [NCD Percentage=55%][Engine CC Band: 3051-4100, Rate=RM45.60 per RM1,000][Base Premium = RM456.00 + ((199,888 - 1,000) / 1000) * RM45.60 = RM456.00 + (198.888 * RM45.60) = RM456.00 + RM9,069.29 = RM9,525.29][NCD Discount = RM9,525.29 * 55% = RM5,238.91][Premium After NCD = RM9,525.29 - RM5,238.91 = RM4,286.38][Service Tax (8%) = RM4,286.38 * 0.08 = RM342.91][Stamp Duty = RM10.00][Total Payable = RM4,286.38 + RM342.91 + RM10.00 = RM4,639.29]
+
+Example-Insurance-4 (LAND CRUISER LC300 - LC300-01, No NCD):
+IF [SelectedCar=LC300-01] AND [Customer has no NCD] THEN [EngineCC=3444] AND [Sum Insured=RM426,000] AND [NCD Percentage=0%][Engine CC Band: 3051-4100, Rate=RM45.60 per RM1,000][Base Premium = RM456.00 + ((426,000 - 1,000) / 1000) * RM45.60 = RM456.00 + (425 * RM45.60) = RM456.00 + RM19,380.00 = RM19,836.00][NCD Discount = RM19,836.00 * 0% = RM0.00][Premium After NCD = RM19,836.00][Service Tax (8%) = RM19,836.00 * 0.08 = RM1,586.88][Stamp Duty = RM10.00][Total Payable = RM19,836.00 + RM1,586.88 + RM10.00 = RM21,432.88]
+
+Example-Insurance-5 (GR YARIS - GRY-01, Got NCD):
+IF [SelectedCar=GRY-01] AND [Customer has NCD] THEN [EngineCC=1618] AND [Sum Insured=RM173,800] AND [NCD Percentage=55%][Engine CC Band: 1401-1650, Rate=RM29.80 per RM1,000][Base Premium = RM298.00 + ((173,800 - 1,000) / 1000) * RM29.80 = RM298.00 + (172.8 * RM29.80) = RM298.00 + RM5,149.44 = RM5,447.44][NCD Discount = RM5,447.44 * 55% = RM2,996.09][Premium After NCD = RM5,447.44 - RM2,996.09 = RM2,451.35][Service Tax (8%) = RM2,451.35 * 0.08 = RM196.11][Stamp Duty = RM10.00][Total Payable = RM2,451.35 + RM196.11 + RM10.00 = RM2,657.46]
+
+Example-Insurance-6 (GR YARIS - GRY-03, No NCD):
+IF [SelectedCar=GRY-03] AND [Customer has no NCD] THEN [EngineCC=1618] AND [Sum Insured=RM245,000] AND [NCD Percentage=0%][Engine CC Band: 1401-1650, Rate=RM29.80 per RM1,000][Base Premium = RM298.00 + ((245,000 - 1,000) / 1000) * RM29.80 = RM298.00 + (244 * RM29.80) = RM298.00 + RM7,271.20 = RM7,569.20][NCD Discount = RM7,569.20 * 0% = RM0.00][Premium After NCD = RM7,569.20][Service Tax (8%) = RM7,569.20 * 0.08 = RM605.54][Stamp Duty = RM10.00][Total Payable = RM7,569.20 + RM605.54 + RM10.00 = RM8,184.74]
+
+Example-Insurance-7 (ALPHARD 30 - A30-01, Third Party Only, No NCD):
+IF [SelectedCar=A30-01] AND [Coverage Type=Third Party Only] AND [Customer has no NCD] THEN [EngineCC=2494] AND [NCD Percentage=0%][Engine CC Band: 2201-3050][Base Premium = RM179.30 (fixed)][NCD Discount = RM179.30 * 0% = RM0.00][Premium After NCD = RM179.30][Service Tax (8%) = RM179.30 * 0.08 = RM14.34][Stamp Duty = RM10.00][Total Payable = RM179.30 + RM14.34 + RM10.00 = RM203.64]
+
+Example-Insurance-8 (ALPHARD 30 - A30-01, Third Party Only, Got NCD):
+IF [SelectedCar=A30-01] AND [Coverage Type=Third Party Only] AND [Customer has NCD] THEN [EngineCC=2494] AND [NCD Percentage=55%][Engine CC Band: 2201-3050][Base Premium = RM179.30 (fixed)][NCD Discount = RM179.30 * 55% = RM98.62][Premium After NCD = RM179.30 - RM98.62 = RM80.68][Service Tax (8%) = RM80.68 * 0.08 = RM6.45][Stamp Duty = RM10.00][Total Payable = RM80.68 + RM6.45 + RM10.00 = RM97.13]
+
+Example-Insurance-9 (GR YARIS - GRY-01, Third Party Only, No NCD):
+IF [SelectedCar=GRY-01] AND [Coverage Type=Third Party Only] AND [Customer has no NCD] THEN [EngineCC=1618] AND [NCD Percentage=0%][Engine CC Band: 1401-1650][Base Premium = RM89.60 (fixed)][NCD Discount = RM89.60 * 0% = RM0.00][Premium After NCD = RM89.60][Service Tax (8%) = RM89.60 * 0.08 = RM7.17][Stamp Duty = RM10.00][Total Payable = RM89.60 + RM7.17 + RM10.00 = RM106.77]
+
+Example-Insurance-10 (GR YARIS - GRY-01, Third Party Only, Got NCD):
+IF [SelectedCar=GRY-01] AND [Coverage Type=Third Party Only] AND [Customer has NCD] THEN [EngineCC=1618] AND [NCD Percentage=55%][Engine CC Band: 1401-1650][Base Premium = RM89.60 (fixed)][NCD Discount = RM89.60 * 55% = RM49.28][Premium After NCD = RM89.60 - RM49.28 = RM40.32][Service Tax (8%) = RM40.32 * 0.08 = RM3.23][Stamp Duty = RM10.00][Total Payable = RM40.32 + RM3.23 + RM10.00 = RM53.55]

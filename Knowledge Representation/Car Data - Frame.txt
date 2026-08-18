@@ -1,0 +1,600 @@
+CAR DATA FRAMES
+
+1. FRAME: ALPHARD 40
+
+Frame: ALPHARD 40
+Default Model: Toyota Alphard
+Model Group: Alphard 40
+Variant: Z, Executive Lounge
+Default Body Type: MPV
+Default Road Tax Category: Non-Saloon
+Default Transmission: AT, CVT，E-CVT
+Default Seats: 7
+Powertrain: 2.5L Hybrid, 2.5L
+Drivetrain: FWD, 4WD
+Suitable Use Case: Luxury family MPV, family/business use, 7-seat comfort
+Individual Car Frames: A40-01, A40-02, A40-03, A40-04, A40-05, A40-06, A40-07
+
+Frame: A40-01 instance-of: ALPHARD 40
+Model Group: ALPHARD 40
+Model: Toyota Alphard
+Year: 2026
+Variant: Z
+Registration Status: Unregistered
+Body Type: MPV
+Engine CC: 2500
+Powertrain: 2.5L Hybrid
+Drivetrain: FWD
+Road Tax Category: Non-Saloon
+Transmission: E-CVT
+Seats: 7
+Exterior Colour: Black exterior
+Interior Colour: Black interior
+car report grade: S
+Mileage_Value: 30
+Price: RM362,000
+Location: QRZ Motorsports Sdn Bhd
+dealer phone: 03-9226 3100
+Key Features:  blind spot monitor, panoramic view monitor, auto side step, JBL sound system, head up display, Moonroof
+Vehicle Picture URL: https://8.ajes.com/imgs/3aSIET6sSPjc9oGGBbHvwUU9rfym6IJVhQ777xWZKODHn7
+Vehicle Picture URL 2: https://8.ajes.com/imgs/3aSIET6sSPjc9oGGBbHvwUU9rfym6IJVhQ77THz9jqzLTT
+Auction Report Image URL: https://8.ajes.com/imgs/3aSIET6sSPjdBew6MQMyEAK722oxDYKGIprhS7noUBXWZ7
+
+Frame: A40-02 instance-of: ALPHARD 40
+Model Group: ALPHARD 40
+Model: Toyota Alphard
+Year: 2026
+Variant: Z 
+Registration Status: Unregistered
+Body Type: MPV
+Engine CC: 2500
+Powertrain: 2.5L Hybrid
+Drivetrain: FWD
+Road Tax Category: Non-Saloon
+Transmission: E-CVT
+Seats: 7
+Exterior Colour: White exterior
+Interior Colour: Not specified
+car report grade: 5
+Mileage_Value: 869
+Price: RM328,000
+Location: QRZ Motorsports Sdn Bhd
+dealer phone: 03-9226 3100
+Key Features: auto side step, head up display, panoramic view monitor, Moonroof, 14-inch display navigation system
+Vehicle Picture URL: https://8.ajes.com/imgs/sfNl4CCguoKAn320wY7i2hVYFB1aAySTgycFb0jXOS4BI2
+Vehicle Picture URL 2: https://8.ajes.com/imgs/sfNl4CCguoKAn320wY7i2hVYFB1aAySTgycFYiW7ntZGeO&w=320
+Auction Report Image URL: https://8.ajes.com/imgs/sfNl4CCguoKTpTNqYA0WD4PtaCWALV3PPXEhFeeTzyxL2v
+
+Frame: A40-03 instance-of: ALPHARD 40
+Model Group: ALPHARD 40
+Model: Toyota Alphard
+Year: 2025
+Variant: Z
+Registration Status: Unregistered
+Body Type: MPV
+Engine CC: 2500
+Road Tax Category: Non-Saloon
+Transmission: AT
+Powertrain: 2.5L
+Drivetrain: FWD
+Seats: 7
+Exterior Colour: gold exterior
+Interior Colour: black interior
+car report grade: S
+Mileage_Value: 17
+Price: RM360,000
+Location: Rangers Technology Sdn Bhd
+dealer phone: 03-7831 8055
+Key Features: JBL sound system, auto side step, head up display, digital inner mirror, moonroof, Modelista aero kit, panoramic view monitor, 14-inch display navigation system
+Vehicle Picture URL: https://8.ajes.com/imgs/3auIjdccNYtAAd6vsCbyrhsnhZA16BDmia334hSX7mIMfA&w=320
+Vehicle Picture URL 2: https://8.ajes.com/imgs/3auIjdccNYtAAd6vsCbyrhsnhZA16BDmia33Qrv6EYEQMn&w=320
+Auction Report Image URL: https://8.ajes.com/imgs/3auIjdccNYtC43UUEhgByXikRLqbDRE8IJndOQjmga42RA
+
+Frame: A40-04 instance-of: ALPHARD 40
+Model Group: ALPHARD 40
+Model: Toyota Alphard
+Year: 2024
+Variant: Z 4WD
+Registration Status: Unregistered
+Body Type: MPV
+Engine CC: 2500
+Road Tax Category: Non-Saloon
+Transmission: AT
+Powertrain: 2.5L
+Drivetrain: 4WD
+Seats: 7
+Exterior Colour: White exterior
+Interior Colour: Black interior
+car report grade: 5
+Mileage_Value: 8133
+Price: RM339,000
+Location: Rangers Technology Sdn Bhd
+dealer phone: 03-7831 8055
+Key Features: digital inner mirror, blind spot monitoring
+Vehicle Picture URL: https://8.ajes.com/imgs/sfNl4CCguoKAn320wY8sx98jmm5ggNs9mx3F1cyv25QaF6&w=320
+Vehicle Picture URL 2: https://8.ajes.com/imgs/sfNl4CCguoKAn320wY8sx98jmm5ggNs9mx3FNmaDzGMfbS&w=320
+Auction Report Image URL: https://8.ajes.com/imgs/sfNl4CCguoKTpTNqYAb89U1NRo1Gs0C5VWuhuhtqLLkjYz
+
+Frame: A40-05 instance-of: ALPHARD 40
+Model Group: ALPHARD 40
+Model: Toyota Alphard
+Year: 2025
+Variant: Executive Lounge Hybrid
+Registration Status: Unregistered
+Body Type: MPV
+Engine CC: 2500
+Road Tax Category: Non-Saloon
+Transmission: E-CVT
+Powertrain: 2.5L
+Drivetrain: 4WD
+Seats: 7
+Exterior Colour: White exterior
+Interior Colour: Black interior
+car report grade: 5
+Mileage_Value: 3410
+Price: RM420,000
+Location: Rangers Technology Sdn Bhd
+dealer phone: 03-7831 8055
+Key Features: Executive Lounge, moonroof, blind spot monitoring, JBL sound system, panoramic view monitor,head-up display, Executive pilot seats
+Vehicle Picture URL: https://8.ajes.com/imgs/sfNl4CCguoKAn320wY0nwRNR7q8TnQHgb00mBsbwWOUKXU&w=320
+Vehicle Picture URL 2: https://8.ajes.com/imgs/sfNl4CCguoKAn320wY0nwRNR7q8TnQHgb00noBNFvqQPuH&w=320
+Auction Report Image URL: https://8.ajes.com/imgs/sfNl4CCguoKTpTNqYAd39DHlBs5jzcRcKyAZ6x7sHvoUho
+
+Frame: A40-06 instance-of: ALPHARD 40
+Model Group: ALPHARD 40
+Model: Toyota Alphard
+Year: 2023
+Variant: Executive lounge 4WD
+Registration Status: Unregistered
+Body Type: MPV
+Engine CC: 2500
+Road Tax Category: Non-Saloon
+Transmission: E-CVT
+Powertrain: 2.5L
+Drivetrain: 4WD
+Seats: 7
+Exterior Colour: Black exterior
+Interior Colour: Beige interior
+car report grade: 5
+Mileage_Value: 2739
+Price: RM440,000
+Location: QRZ Motorsports Sdn Bhd
+dealer phone: 03-9226 3100
+Key Features: Moonroof, panoramic view monitor,auto side step, surround view camera, blind spot monitor, JBL sound system, full Modelista bodykit, Executive pliot seats, 19-inch sport rims
+Vehicle Picture URL: https://8.ajes.com/imgs/sfNl4CCguoKAn320wYbWbQIA6Qd2YXmraJV4DyN5XS7jeC&w=320
+Vehicle Picture URL 2: https://8.ajes.com/imgs/sfNl4CCguoKAn320wYbWbQIA6Qd2YXmraJV5qIpdwu3nLp&w=320
+Auction Report Image URL: https://8.ajes.com/imgs/sfNl4CCguoKTpTNqYAfANCC5AS0sajwnK0mG8DI1IyAsy7
+
+Frame: A40-07 instance-of: ALPHARD 40
+Model Group: ALPHARD 40
+Model: Toyota Alphard
+Year: 2025
+Variant: Executive lounge
+Registration Status: Unregistered
+Body Type: MPV
+Engine CC: 2500
+Road Tax Category: Non-Saloon
+Transmission: AT
+Powertrain: 2.5L
+Drivetrain: FWD
+Seats: 7
+Exterior Colour: White exterior
+Interior Colour: Beige interior
+car report grade: 4
+Mileage_Value: 11709
+Price: RM390,000
+Location: QRZ Motorsports Sdn Bhd
+dealer phone: 03-9226 3100
+Key Features: Full Modelista bodykit, 19-inch sport rims, Full segment TV, Panoramic view monitor, Digital rearview mirror, JBL sound system, Surround view camera, Blind spot monitor, Moonroof, Executive pliot seats, auto side step
+Vehicle Picture URL: https://8.ajes.com/imgs/sfNl4CCguoKAn320wYbWbQIA6Qd2YXmpCoKDZ6xGsCvmFP&w=320
+Vehicle Picture URL 2: https://8.ajes.com/imgs/sfNl4CCguoKAn320wYbWbQIA6Qd2YXmpCoKEMf0P2errcC&w=320
+Auction Report Image URL: https://8.ajes.com/imgs/sfNl4CCguoKTpTNqYAfANCC5AS0sajwmbOcgtasCdiZvZj
+
+2. FRAME: ALPHARD 30
+
+Frame: ALPHARD 30
+Default Model: Toyota Alphard
+Model Group: Alphard 30
+Variant: X, G, SC, Executive lounge, S Type Gold
+Default Body Type: MPV
+Default Road Tax Category: Non-Saloon
+Default Transmission: CVT
+Powertrain: 2.5L
+Drivetrain: FWD, 4WD
+Default Seats: 7
+Suitable Use Case: Family MPV, lower-budget Alphard, 7-seat comfort, alphard 30
+Individual Car Frames: A30-01, A30-02, A30-03, A30-04, A30-05
+
+Frame: A30-01 instance-of: ALPHARD 30
+Model Group: ALPHARD 30
+Model: Toyota Alphard
+Year: 2023
+Variant: SC
+Registration Status: Unregistered
+Body Type: MPV
+Engine CC: 2500
+Road Tax Category: Non-Saloon
+Transmission: CVT
+Powertrain: 2.5L
+Drivetrain: FWD
+Seats: 7
+Exterior Colour: White exterior
+Interior Colour: Black Interior
+car report grade: 4.5
+Mileage_Value: 19039
+Price: RM220,000
+Location: Rangers Technology Sdn Bhd
+dealer phone: 03-7831 8055
+Key Features: Modelista bodykit, Two power sliding doors, electirc rear boot, Genuine navigation system, Back Camera, Steering heater, LED Headlight, Push Start, Leather seat with ventilation and heating, Rear pliot seat
+Dealer Claims: 2 Year Warranty for Air conditioning system, Engine, Gearbox, ECU, Steering mechanism
+Vehicle Picture URL: https://8.ajes.com/imgs/3aSIET6sSPjc9oGGBbHvwUU9rfym6IJUOccqPabuvwD8We&w=320
+Vehicle Picture URL 2: https://8.ajes.com/imgs/3aSIET6sSPjc9oGGBbHvwUU9rfym6IJUOccrCjND59zct2&w=320
+Auction Report Image URL: https://8.ajes.com/imgs/3aSIET6sSPjdBew6MQMyEAK722oxDYKGeLxCAIBTFjXnye
+
+Frame: A30-02 instance-of: ALPHARD 30
+Model Group: ALPHARD 30
+Model: Toyota Alphard
+Year: 2023
+Variant: SC
+Registration Status: Unregistered
+Body Type: MPV
+Engine CC: 2500
+Road Tax Category: Non-Saloon
+Transmission: CVT
+Powertrain: 2.5L
+Drivetrain: FWD
+Seats: 7
+Exterior Colour: White exterior
+Interior Colour: Black interior
+car report grade: 4.5
+Mileage_Value: 34796
+Price: RM230,000
+Location: QRZ Motorsports Sdn Bhd
+dealer phone: 03-9226 3100
+Key Features: Modelista bodykit, Two Power sliding doors, electirc rear boot, Genuine navigation system, Rear entertainment system, 360 cacmera, Steering heater, LED Headlight, Push Start, Leather seat with ventilation and heating, digital inner mirror, JBL sound system, Rear pliot seat 
+Vehicle Picture URL: https://8.ajes.com/imgs/6VjlpL72snbLCPlHSHnrdi8kLVS6wkOr6Ir2Ivl8bKOFwxQ&w=320
+Vehicle Picture URL 2: https://8.ajes.com/imgs/6VjlpL72snbLCPlHSHnrdi8kLVS6wkOr6Ir2Ivl8ebilHRV&w=320
+Auction Report Image URL: https://8.ajes.com/imgs/sfNl4CCguoKTpTrOgDRrk6xf7RNj9bJpCPmZMg0O7yio85
+
+Frame: A30-03 instance-of: ALPHARD 30
+Model Group: ALPHARD 30
+Model: Toyota Alphard
+Year: 2022
+Variant: Executive Lounge
+Registration Status: Unregistered
+Body Type: MPV
+Engine CC: 2500
+Road Tax Category: Non-Saloon
+Transmission: CVT
+Powertrain: 2.5L Hybrid
+Drivetrain: 4WD
+Seats: 7
+Exterior Colour: Black exterior
+Interior Colour: Black interior
+car report grade: 4
+Mileage_Value: 21242
+Price: RM225,000
+Location: QRZ Motorsports Sdn Bhd
+dealer phone: 03-9226 3100
+Key Features: Two Power sliding doors, electirc rear boot, Genuine navigation system, Rear entertainment system, 360 cacmera, Steering heater, LED Headlight, Push Start, Leather seat with ventilation and heating, digital inner mirror, JBL sound system, Rear pliot seat, Moonroof, Sunroof
+Vehicle Picture URL: https://8.ajes.com/imgs/shtmzy04uL2xLaWVNs3k3irf6oF6PPsrAE0hAu9V82ooHD&w=320
+Vehicle Picture URL 2: https://8.ajes.com/imgs/shtmzy04uL2xLaWVNs3k3irf6oF6PPsrAE0inDL4FDkteq&w=320
+Auction Report Image URL: https://8.ajes.com/imgs/shtmzy04uL2QO3Jdf56YE5kJAqBw2bCoa4AU5z4QRHSy28
+
+Frame: A30-04 instance-of: ALPHARD 30
+Model Group: ALPHARD 30
+Model: Toyota Alphard
+Year: 2022
+Variant: SC
+Registration Status: Unregistered
+Body Type: MPV
+Engine CC: 3500
+Road Tax Category: Non-Saloon
+Transmission: CVT
+Powertrain: 3.5L
+Drivetrain: FWD
+Seats: 7
+Exterior Colour: Black exterior
+Interior Colour: Black interior
+car report grade: 4
+Mileage_Value: 103339
+Price: RM195,000
+Location: Rangers Technology Sdn Bhd
+dealer phone: 03-7831 8055
+Key Features: Modelista bodykit, Two Power sliding doors, electirc rear boot, Genuine navigation system, Rear entertainment system, 360 cacmera, Steering heater, LED Headlight, Push Start, Leather seat with ventilation and heating, digital inner mirror, JBL sound system, Rear pliot seat, Moonroof, Sunroof
+Vehicle Picture URL: https://8.ajes.com/imgs/3aSIET6sSPjc9oGGBbHvwUU9rfym6IJVQqjngiRWpJl8gv&w=320
+Vehicle Picture URL 2: https://8.ajes.com/imgs/3aSIET6sSPjc9oGGBbHvwUU9rfym6IJVQqjo4su5YlhbNi&w=320
+Auction Report Image URL: https://8.ajes.com/imgs/3aSIET6sSPjdBew6MQMyEAK722oxDYKHgZEz2RilzwFmSv
+
+Frame: A30-05 instance-of: ALPHARD 30
+Model Group: ALPHARD 30
+Model: Toyota Alphard
+Year: 2023
+Variant: Type gold
+Registration Status: Unregistered
+Body Type: MPV
+Engine CC: 2500
+Road Tax Category: Non-Saloon
+Transmission: CVT
+Powertrain: 2.5L
+Drivetrain: FWD
+Seats: 7
+Exterior Colour: Black exterior
+Interior Colour: Black interior
+car report grade: 4.5
+Mileage_Value: 29851
+Price: RM215,000
+Location: Rangers Technology Sdn Bhd
+dealer phone: 03-7831 8055
+Key Features: Two Power sliding doors, electirc rear boot, Genuine navigation system, Rear entertainment system, Back cacmera, Steering heater, LED Headlight, Push Start, Half leather seat with ventilation and heating, digital inner mirror, JBL sound system, Rear pliot seat
+Vehicle Picture URL: https://8.ajes.com/imgs/3aSIET6sSPjc9oGGBbHPmxwe4Vz693tvKgV54vwLnuJAyT&w=320
+Vehicle Picture URL 2: https://8.ajes.com/imgs/3aSIET6sSPjc9oGGBbHPmxwe4Vz693tvKgV5QF9TW7FF6G&w=320
+Auction Report Image URL: https://8.ajes.com/imgs/3aSIET6sSPjdBew6MQMSudmbDHpgGiuhaQgfP4Xaxi4QaT
+
+3. FRAME: LAND CRUISER LC300
+
+Frame: LAND CRUISER LC300
+Default Model: Toyota Land Cruiser
+Model Group: LC300
+Variant: VX, ZX, GR Sport
+Default Body Type: SUV
+Default Road Tax Category: Non-Saloon
+Default Transmission: AT
+Powertrain: 3.3L Diesel TT(Twin-Turbo), 3.5L Petrol TT(Twin-Turbo)
+Drivetrain: 4WD
+Default Seats: 7
+Suitable Use Case: Large luxury SUV, rugged image, 7-seat SUV
+Individual Car Frames: LC300-01, LC300-02, LC300-03, LC300-04, LC300-05
+
+Frame: LC300-01 instance-of: LAND CRUISER LC300
+Model Group: LAND CRUISER LC300
+Model: Toyota Land Cruiser
+Year: 2025
+Variant: VX
+Registration Status: Not specified
+Body Type: SUV
+Engine CC: 3300
+Road Tax Category: Non-Saloon
+Transmission: AT
+Powertrain: 3.5L Petrol TT(Twin-Turbo)
+Drivetrain: 4WD
+Seats: 7
+Exterior Colour: White exterior
+Interior Colour: Black interior
+car report grade: 4.5
+Mileage_Value: 13113
+Price: RM406,000
+Location: Rangers Technology Sdn Bhd
+dealer phone: 03-7831 8055
+Key Features: 360 camera，LED Headlight, leather seat with ventilation and heater
+Vehicle Picture URL: https://8.ajes.com/imgs/3aKIxF8IbSmEX10CSZR0P2aruU1HCszr7iZnqICPxXfnkO&w=320
+Vehicle Picture URL 2: https://8.ajes.com/imgs/3aKIxF8IbSmEX10CSZR0P2aruU1HCszr7iZodSeY7zbrRB&w=320
+Auction Report Image URL: https://8.ajes.com/imgs/3aKIxF8IbSmGpPZ35EWcWH1p5FQTaIAcwSkzch4eHKzCWO
+
+Frame: LC300-02 instance-of: LAND CRUISER LC300
+Model Group: LAND CRUISER LC300
+Model: Toyota Land Cruiser
+Year: 2024
+Variant: ZX
+Registration Status: Not specified
+Body Type: SUV
+Engine CC: 3500
+Road Tax Category: Non-Saloon
+Transmission: AT
+Powertrain: 3.5L Petrol TT(Twin-Turbo)
+Drivetrain: 4WD
+Seats: 7
+Exterior Colour: Black exterior
+Interior Colour: Beige interior
+car report grade: 5
+Mileage_Value: 2441
+Price: RM446,000
+Location: QRZ Motorsports Sdn Bhd
+dealer phone: 03-9226 3100
+Key Features: 360 camera，LED Headlight, leather seat with ventilation and heater, JBL sound system, drive recorder,modelista bodykit, 20-inch sport rims, rear entertainment system, Cooler box, Sunroof, Fingerprint push start
+Vehicle Picture URL: https://8.ajes.com/imgs/2W7dIWIrs3lffOHz1EoEdQXNjsoRpPpPl36iToll4pJcJ0GtHv5&w=320
+Vehicle Picture URL 2: https://8.ajes.com/imgs/2W7dIWIrs3lffOHz1EoEdQXNjsoRpPpPl36iToll4pJcLXjuGg6&w=320
+Vehicle Picture URL 3: https://8.ajes.com/imgs/2W7dIWIrs3lffOHz1EoEdQXNjsoRpPpPl36iToll4pJcJIptTEt&w=320
+Vehicle Picture URL 4: https://8.ajes.com/imgs/427wxhcJlShZm2NkLkP1Hw4BGrHB6QugaN5YzU9ewfnYnUv7CxMRNI&w=320
+Vehicle Picture URL 5: https://8.ajes.com/imgs/427wxhcJlShZm2NkLkP1Hw4BGrHB6QugaN5YzU9ewfnYnUvbtv0erS&w=320
+Vehicle Picture URL 6: https://8.ajes.com/imgs/427wxhcJlShZm2NkLkP1Hw4BGrHB6QugaN5YzU9ewfnYnUviKWbMq8&w=320
+Auction Report Image URL: https://8.ajes.com/imgs/2W7dIWIrs3lgyHjRYf7SyXzzzSvFRSMjpmFUqJttGhJ85XVXX9X
+
+Frame: LC300-03 instance-of: LAND CRUISER LC300
+Model Group: LAND CRUISER LC300
+Model: Toyota Land Cruiser
+Year: 2024
+Variant: GR sport
+Registration Status: Not specified
+Body Type: SUV
+Engine CC: 3500
+Road Tax Category: Non-Saloon
+Transmission: AT
+Powertrain: 3.5L Petrol TT(Twin-Turbo)
+Drivetrain: 4WD
+Seats: 7
+Exterior Colour: White exterior
+Interior Colour: Black interior
+car report grade: 6
+Mileage_Value: 17
+Price: RM476,000
+Location: QRZ Motorsports Sdn Bhd
+dealer phone: 03-9226 3100
+Key Features: 360 camera，LED Headlight, leather seat with ventilation and heater, JBL sound system, drive recorder,GR sport bodykit and rims, rear entertainment system, Cooler box, Sunroof, Fingerprint push start
+Vehicle Picture URL: https://8.ajes.com/imgs/shtmzy04uL2xLaWVNs88wDEBryOo3ORKtPWe2JL78DAM1m&w=320
+Vehicle Picture URL 2: https://8.ajes.com/imgs/shtmzy04uL2xLaWVNs88wDEBryOo3ORKtPWeOTneGfwQx0&w=320
+Auction Report Image URL: https://8.ajes.com/imgs/shtmzy04uL2QO3Jdf5aM9py6WAKOeb2H4fnQvOG2Sk5VjQ
+
+Frame: LC300-04 instance-of: LAND CRUISER LC300
+Model Group: LAND CRUISER LC300
+Model: Toyota Land Cruiser
+Year: 2024
+Variant: GR sport
+Registration Status: Not specified
+Body Type: SUV
+Engine CC: 3500
+Road Tax Category: Non-Saloon
+Transmission: AT
+Powertrain: 3.3L Diesel TT(Twin-Turbo)
+Drivetrain: 4WD
+Seats: 7
+Exterior Colour: Black with silver exterior
+Interior Colour: Black with red interior
+car report grade: 4.5
+Mileage_Value: 5645
+Price: RM468,000
+Location: Rangers Technology Sdn Bhd
+dealer phone: 03-7831 8055
+Key Features: 360 camera，LED Headlight, leather seat with ventilation and heater, JBL sound system, drive recorder,GR sport bodykit and rims, rear entertainment system, Cooler box, Sunroof, Fingerprint push start
+Vehicle Picture URL: https://8.ajes.com/imgs/sfNl4CCguoKAn320wYbWbQIA6Qd2YXmrgUOzuep188NhXe&w=320
+Vehicle Picture URL 2: https://8.ajes.com/imgs/sfNl4CCguoKAn320wYbWbQIA6Qd2YXmrgUOAho29FJJmu2&w=320
+Auction Report Image URL: https://8.ajes.com/imgs/sfNl4CCguoKTpTNqYAfANCC5AS0sajwnQkgbYjjVROhrgI
+
+Frame: LC300-05 instance-of: LAND CRUISER LC300
+Model Group: LAND CRUISER LC300
+Model: Toyota Land Cruiser
+Year: 2025
+Variant: GR sport
+Registration Status: Not specified
+Body Type: SUV
+Engine CC: 3500
+Road Tax Category: Non-Saloon
+Transmission: AT
+Powertrain: 3.3L Diesel TT(Twin-Turbo)
+Drivetrain: 4WD
+Seats: 7
+Exterior Colour: White exterior
+Interior Colour: Black with red interior
+car report grade: 4.5
+Mileage_Value: 567
+Price: RM488,000
+Location: Rangers Technology Sdn Bhd
+dealer phone: 03-7831 8055
+Key Features: 360 camera，LED Headlight, leather seat with ventilation and heater, JBL sound system, drive recorder,GR sport bodykit and rims, rear entertainment system, Cooler box, Sunroof, Fingerprint push start, blind spot monitor, 
+Vehicle Picture URL: https://8.ajes.com/imgs/sfNl4CCguoKAn320wY8sx98jmm5ggNs7kxYA6mogQmt09V&w=320
+Vehicle Picture URL 2: https://8.ajes.com/imgs/sfNl4CCguoKAn320wY8sx98jmm5ggNs7kxYASw1poYpdFI&w=320
+Auction Report Image URL: https://8.ajes.com/imgs/sfNl4CCguoKTpTNqYAb89U1NRo1Gs0C3TXqczrjcB3Xisp
+
+4. FRAME: GR YARIS
+
+Frame: GR YARIS
+Default Model: Toyota GR Yaris
+Model Group: GR Yaris
+Variant: RZ, RZ High Spec, RS
+Default Body Type: Hatchback
+Default Road Tax Category: Saloon
+Default Transmission: 6MT,Direct Shift-CVT (10-speed sequential shift mode), 8AT (DAT)
+Powertrain: 1.6L Turbo (3 Cylinder), 1.5L Dynamic Force (3 Cylinder)
+Drivetrain: 4WD, FWD
+Default Seats: 4
+Suitable Use Case: Manual performance car, compact hot hatch, enthusiast driving
+Individual Car Frames: GRY-01, GRY-02, GRY-03, GRY-04
+
+Frame: GRY-01 instance-of: GR YARIS
+Model Group: GR YARIS
+Model: Toyota GR Yaris
+Year: 2025
+Variant: RZ High Spec
+Registration Status: Unregistered
+Body Type: Hatchback
+Engine CC: 1600
+Road Tax Category: Saloon
+Transmission: AT
+Powertrain: 1.6L Turbo
+Drivetrain: 4WD
+Seats: 4
+Exterior Colour: White exterior
+Interior Colour: Black interior
+car report grade: 5
+Mileage_Value: 3114
+Price: RM220,000
+Location: Rangers Technology Sdn Bhd
+dealer phone: 03-7831 8055
+Key Features: Semi half leather seat, carbon roof, JBL sound system, 19-inch Alloy-wheel with brake caliper, Cooling Package, Display Audio, Back camera
+Vehicle Picture URL: https://8.ajes.com/imgs/sfNl4CCguoKAn320wY8sx98jmm5ggNs7jjoG8e5hOvJlNB&w=320
+Vehicle Picture URL 2: https://8.ajes.com/imgs/sfNl4CCguoKAn320wY8sx98jmm5ggNs7jjoGUnGqn8Fqko&w=320
+Auction Report Image URL: https://8.ajes.com/imgs/sfNl4CCguoKTpTNqYAb89U1NRo1Gs0C3SIQiBiZdzcdv86
+
+Frame: GRY-02 instance-of: GR YARIS
+Model Group: GR YARIS
+Model: Toyota GR Yaris
+Year: 2025
+Variant: RZ High Spec
+Registration Status: Unregistered
+Body Type: Hatchback
+Engine CC: 1600
+Road Tax Category: Saloon
+Transmission: MT
+Powertrain: 1.6L Turbo
+Drivetrain: 4WD
+Seats: 4
+Exterior Colour: Grey exterior
+Interior Colour: Black interior
+car report grade: 5
+Mileage_Value: 40
+Price: RM240,000
+Location: Rangers Technology Sdn Bhd
+dealer phone: 03-7831 8055
+Key Features: Semi half leather seat, carbon roof, JBL sound system, 19-inch Alloy-wheel, Cooling Package, Back camera, Limited Edition 100 unit, I-MT auto rev match, Blind spot monitor
+Vehicle Picture URL: https://8.ajes.com/imgs/gabbwTKYUSWlJkzIz8AhpvF4597gbtRmpymnQ1nziWp96zna&w=320
+Vehicle Picture URL 2: https://8.ajes.com/imgs/gabbwTKYUSWlJkzIz8AhpvF4597gbtRmpymnQcgTx1Mj9Fj2&w=320
+Vehicle Picture URL 3: https://8.ajes.com/imgs/gabbwTKYUSWlJkzIz8AhpvF4597gbtRmpymnQ3L30m5XTMXx&w=320
+Vehicle Picture URL 4: https://8.ajes.com/imgs/4o9lpTGQLVweyvjulmABElDBDRHjopgbHmcGZW577pwKpeyEN&w=320
+Vehicle Picture URL 5: https://8.ajes.com/imgs/4o9lpTGQLVweyvjulmABElDBDRHjopgbHmcGZW5dFh6rSUSqL&w=320
+Auction Report Image URL: https://8.ajes.com/imgs/gabbwTKYUSWwCfborj6UVw0erVI6pijCO4053OvfUr6JrXFZ
+
+Frame: GRY-03 instance-of: GR YARIS
+Model Group: GR YARIS
+Model: Toyota GR Yaris
+Year: 2021
+Variant: RS
+Registration Status: Unregistered
+Body Type: Hatchback
+Engine CC: 1500
+Road Tax Category: Saloon
+Transmission: Direct Shift-CVT (10-speed sequential shift mode)
+Powertrain: 1.5L Dynamic Force (3 Cylinder)
+Drivetrain: FWD
+Seats: 4
+Exterior Colour: White exterior
+Interior Colour: Black interior
+car report grade: 4.5
+Mileage_Value: 32605
+Price: RM180,000
+Location: QRZ Motorsports Sdn Bhd
+dealer phone: 03-9226 3100
+Key Features: Semi half leather seat with heater, 19-inch Alloy-wheel, Back camera, Steering wheel heater, paddle shift
+Vehicle Picture URL: https://8.ajes.com/imgs/2VZ6YJfBBbSh4pnuMNJZXNFdEK27sl9v3DB1oKddU8O6HLYUkPX&w=320
+Vehicle Picture URL 2: https://8.ajes.com/imgs/2VZ6YJfBBbSh4pnuMNJZXNFdEK27sl9v3DB1oKddU8O6KzBVjAY&w=320
+Vehicle Picture URL 3: https://8.ajes.com/imgs/41VqkXTGhJq91zs0ssJel2BlIC4K7i3lCbmRJDa5MRYAEBNYyXvgyn&w=320
+Vehicle Picture URL 4: https://8.ajes.com/imgs/2VZ6YJfBBbSh4pnuMNJZXNFdEK27sl9v3DB1oKddU8O6IkHUwZm&w=320
+Vehicle Picture URL 5: https://8.ajes.com/imgs/41VqkXTGhJq91zs0ssJel2BlIC4K7i3lCbmRJDa5MRYAEBO4pURDcx&w=320
+Auction Report Image URL: https://8.ajes.com/imgs/2VZ6YJfBBbSimhZNKoseiUgZVa8UUouZ7YbBW6lmwZO14AeoAtQ
+
+Frame: GRY-04 instance-of: GR YARIS
+Model Group: GR YARIS
+Model: Toyota GR Yaris
+Year: 2022
+Variant: RZ
+Registration Status: Unregistered
+Body Type: Hatchback
+Engine CC: 1600
+Road Tax Category: Saloon
+Transmission: MT
+Powertrain: 1.6L Turbo (3 Cylinder)
+Drivetrain: 4WD
+Seats: 4
+Exterior Colour: White exterior
+Interior Colour: Black interior
+car report grade: 5
+Mileage_Value: 17101
+Price: RM199,800
+Location: QRZ Motorsports Sdn Bhd
+dealer phone: 03-9226 3100
+Key Features: Semi half leather seat, carbon roof, JBL sound system, 19-inch Alloy-wheel, Cooling Package, Back camera, Limited Edition 100 unit, I-MT auto rev match, Blind spot monitor
+Vehicle Picture URL: https://8.ajes.com/imgs/3aKIxF8IbSmEX10CSZRJIMPBNWU4qOOVEqyE2JI2T6L6o9&w=320
+Vehicle Picture URL 2: https://8.ajes.com/imgs/3aKIxF8IbSmEX10CSZRJIMPBNWU4qOOVEqyEOTkarHH0UV&w=320
+Vehicle Picture URL 3: https://8.ajes.com/imgs/3aKIxF8IbSmEX10CSZRJIMPBNWU4qOOVEqyMKrty2P4TcP&w=320
+Vehicle Picture URL 4: https://8.ajes.com/imgs/3aKIxF8IbSmEX10CSZRJIMPBNWU4qOOVEqyNxB6GAqZXJC&w=320
+Vehicle Picture URL 5: https://8.ajes.com/imgs/dyJ3uWjaFCtMUvkADPznPLSiRiTlzQxoa01fxVHbrk&w=320
+Auction Report Image URL: https://8.ajes.com/imgs/3aKIxF8IbSmGpPZ35EWMQsFznIKeZ5PH5ZTPNi9r3T6l19

@@ -1,0 +1,81 @@
+RECON CAR BUYING FLOW PRODUCTION RULES
+
+Buying Flow Stages:
+Stage 1: Understand Buyer Preference
+Stage 2: Recommend Suitable Cars from CAR_DATA_FRAMES
+Stage 4: Viewing, Test Drive, Availability, or Booking Enquiry
+Stage 5: Choose Payment Method: Cash or Loan
+Stage 6A: Cash Payment Guidance
+Stage 6B: Loan Application and Down Payment Guidance
+Stage 7: Insurance
+Stage 8: JPJ Registration
+Stage 9: Road Tax
+Stage 10: Car Collection
+
+Rule-Main:
+
+    IF [BuyingFlowStarted=YES] OR [UserIntent=RecommendCar] OR [UserIntent=BuyCar] OR [UserIntent=BuyingGuidance] THEN
+
+        Rule-1: IF [SelectedCar=UNKNOWN] AND [UserSaysNoPreference=YES] THEN [CurrentStage=RecommendSuitableCars] AND [UseComponent=CAR_DATA_FRAMES] AND [Provide a general recommendation from available car frames.] AND [Explain that it is a broad recommendation because no preference was given.]
+
+    ELSE
+
+        Rule-2: IF [SelectedCar=UNKNOWN] AND [UserPreference=UNKNOWN] THEN [CurrentStage=UnderstandBuyerPreference] AND [Ask for 1 or 2 important preferences first, such as budget and usage purpose.]
+
+        Rule-3: IF [SelectedCar=UNKNOWN] AND [UserPreference=PARTIAL] THEN [CurrentStage=RecommendSuitableCars] AND [UseComponent=CAR_DATA_FRAMES] AND [Use the known preference to recommend suitable cars.] AND [Ask one follow-up question only if the recommendation is still too broad.]
+
+        Rule-4: IF [SelectedCar=UNKNOWN] AND [UserPreference=KNOWN] THEN [CurrentStage=RecommendSuitableCars] AND [UseComponent=CAR_DATA_FRAMES] AND [Compare the user's preference with Price, Suitable Use Case, Body Type, Seats, Transmission, Key Features, Mileage, Year, and Location.]
+
+        Rule-5: IF [UserSelectsRecommendedCar=YES] OR [SelectedCar=KNOWN] THEN [CurrentStage=SelectCar] AND [UseComponent=CAR_DATA_FRAMES] AND [Show the selected car's full frame details.] AND [Then ask whether the user wants availability, viewing, booking, or payment method guidance.]
+
+        Rule-6: IF [SelectedCar=KNOWN] AND [UserWantsViewing=YES] THEN [CurrentStage=DealerContact]
+
+        Rule-7: IF [SelectedCar=KNOWN] AND [UserWantsTestDrive=YES] THEN [CurrentStage=DealerContact]
+
+        Rule-8: IF [SelectedCar=KNOWN] AND [UserWantsBooking=YES] THEN [CurrentStage=DealerContact]
+
+        Rule-9: IF [SelectedCar=KNOWN] AND [UserWantsAvailabilityCheck=YES] THEN [CurrentStage=DealerContact]
+
+        Rule-10: IF [CurrentStage=DealerContact] THEN
+
+            Rule-11: IF [DealerContact=AVAILABLE] THEN [Provide the dealer phone, and location from the selected car frame if available.] AND [Tell the user to contact the dealer directly.]
+
+        ELSE
+
+            Rule-12: IF [DealerContact=NOT_AVAILABLE] THEN [Say dealer contact details are not available in the knowledge base.] AND [Advise the user to confirm availability, viewing, test drive, or booking directly with the dealer.]
+
+        Rule-13: IF [SelectedCar=KNOWN] AND [PaymentMethod=UNKNOWN] THEN [CurrentStage=ChoosePaymentMethod] AND [Ask whether the user wants to proceed with Cash or Loan.]
+
+        Rule-14: IF [PaymentMethod=Cash] THEN
+
+            Rule-15: IF [PaymentMethod=Cash] AND [PaymentDone=UNKNOWN] THEN [CurrentStage=CashPaymentGuidance] AND [Guide the user to confirm the final car price and required payment with the dealer.]
+
+        ELSE
+
+            Rule-16: IF [PaymentMethod=Cash] AND [PaymentDone=NO] THEN [CurrentStage=CashPaymentGuidance] AND [Explain that Insurance, JPJ Registration, and Road Tax should proceed after the required payment is confirmed with the dealer.]
+
+            Rule-17: IF [PaymentMethod=Cash] AND [PaymentDone=YES] THEN [CurrentStage=Insurance] AND [UseComponent=INSURANS_PRODUCTION_RULES]
+
+        Rule-18: IF [PaymentMethod=Loan] THEN
+
+            Rule-19: IF [PaymentMethod=Loan] AND [LoanApproved=UNKNOWN] THEN [CurrentStage=LoanApplication] AND [UseComponent=LOAN_RULES] AND [Guide the user through loan application, down payment, and installment questions using LOAN_RULES.]
+
+        ELSE
+
+            Rule-20: IF [PaymentMethod=Loan] AND [LoanApproved=YES] AND [DownPaymentDone=YES] THEN [CurrentStage=Insurance] AND [UseComponent=INSURANS_PRODUCTION_RULES]
+
+        Rule-21: IF [CurrentStage=Insurance] THEN [UseComponent=INSURANS_PRODUCTION_RULES] AND [NextStage=JPJRegistration]
+
+        Rule-22: IF [InsuranceArranged=YES] THEN [CurrentStage=JPJRegistration] AND [NextStage=RoadTax]
+
+        Rule-23: IF [JPJRegistrationReady=YES] THEN [CurrentStage=RoadTax] AND [UseComponent=ROAD_TAX_PRODUCTION_RULES]
+
+        Rule-24: IF [RoadTaxEstimated=YES] OR [RoadTaxDone=YES] THEN [CurrentStage=CarCollection] AND [Continue to car collection guidance instead of ending the flow.]
+
+        Rule-25: IF [CurrentStage=CarCollection] THEN [Explain that the user should complete final payment, confirm insurance, JPJ registration, road tax, final inspection, and delivery acknowledgement before collecting the car.]
+
+Buying Flow FAQ Rules:
+
+Rule-26: IF [UserAsksFullBuyingProcedure=YES] THEN [Show all stages in order: Understand Buyer Preference, Recommend Suitable Cars from CAR_DATA_FRAMES, Select Car, Viewing/Test Drive/Availability/Booking Enquiry, Choose Payment Method, Cash Payment Guidance or Loan Application and Down Payment Guidance, Insurance, JPJ Registration, Road Tax, and Car Collection.]
+
+Rule-27: IF [UserAsksWhenCanCollectCar=YES] THEN [Explain that collection depends on stock readiness, payment settlement, loan approval if any, insurance, JPJ registration, road tax, and final inspection.]
